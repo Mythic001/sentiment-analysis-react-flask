@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pkl
+venv/
+node_modules/
+dist/
+.env
+.idea/
