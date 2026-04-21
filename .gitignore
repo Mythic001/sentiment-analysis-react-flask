@@ -1,6 +1,8 @@
 __pycache__/
 *.pyc
 *.pkl
+backend/train.ft.txt
+backend/test.ft.txt
 venv/
 node_modules/
 dist/

@@ -2,11 +2,11 @@ from flask import Flask, request, jsonify
 from flask_cors import CORS
 import pickle
 
-# Init app
+
 app = Flask(__name__)
 CORS(app)
 
-# Load saved model and vectorizer
+
 model = pickle.load(open('model.pkl', 'rb'))
 vectorizer = pickle.load(open('vectorizer.pkl', 'rb'))
 
